@@ -7,6 +7,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import re, sys, hashlib
+from stage_site import PUBLISHED
 
 root = Path(__file__).resolve().parents[1]
 BASE = '/Project-Dux/'
@@ -69,6 +70,8 @@ for p, scan in pages.items():
             target = (p.parent / unquote(u.path)).resolve() if u.path else p
         if not target.is_relative_to(root.resolve()) or not target.is_file():
             errors.append(f'{rel}: missing local target {link}'); continue
+        if target.relative_to(root.resolve()).parts[0] not in PUBLISHED:
+            errors.append(f'{rel}: links to {link}, which is not published (see PUBLISHED in tools/stage_site.py)')
         if u.fragment and (target not in pages or unquote(u.fragment) not in pages[target].ids):
             errors.append(f'{rel}: missing anchor {link}')
 

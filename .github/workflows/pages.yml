@@ -5,22 +5,46 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  # The same checks as site-check.yml. Deploy runs only if they pass, so a change that
+  # breaks the build or the site is never published.
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild the library
+        run: python tools/build_library.py
+      - name: Committed pages must match a fresh build
+        run: git diff --exit-code --stat
+      - name: Check links, anchors, assets and structure
+        run: python tools/check_library.py
   deploy:
+    needs: check
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/configure-pages@v5
+      # Publish only the site itself, not research notes, tools, workflows or the README.
+      - name: Stage the public site
+        run: python tools/stage_site.py _site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

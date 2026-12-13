@@ -1,6 +1,6 @@
 # Annotated source records
 
-Research snapshot: 12 November 2026. Source access describes the material actually inspected, not an assertion that unavailable material is absent. Counts refer to the units named. Records S23 to S34 were added in a second review round on the same date: S23 to S28 on learning, effort and tutoring, and S29 to S34 on assessment and on how AI is used in schools. Two further candidates, the EU AI Act’s education provisions and two RAND survey reports, were not added because their official texts could not be inspected.
+Research snapshot: 12 November 2026. Source access describes the material actually inspected, not an assertion that unavailable material is absent. Counts refer to the units named. Records S23 to S34 were added in a second review round on the same date: S23 to S28 on learning, effort and tutoring, and S29 to S34 on assessment and on how AI is used in schools. At that time two further candidates, the EU AI Act’s education provisions and two RAND survey reports, were not added because their official texts could not be inspected. Records S35 to S43 were added in a third review round on 13 December 2026: S35 on the EU AI Act as amended in 2026, S36 to S38 on RAND surveys of AI use in US schools, S39 and S40 on two meta-analyses, one of them retracted, S41 on young children and a scripted voice assistant, and S42 and S43 on two newer tutoring trials. Their access dates are 13 December 2026.
 
 ## Evidence records
 
@@ -492,3 +492,170 @@ The survey does not establish actual time saved, what the time was used for (the
 - **Wellbeing:** heavier users more often reported loneliness. The report itself says a single survey “cannot determine” the direction of this association or rule out other factors.
 
 The census does not measure learning, whether use was permitted, or the accuracy of what children received. Because of the broad definition, “uses AI” is not the same as “uses a chatbot”.
+
+<a id="s35"></a>
+
+### S35 — The EU AI Act's education provisions, as amended in 2026
+
+**Source:** Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), *Official Journal of the European Union*, L series, 12 July 2024, [ELI](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng). It entered into force on [1 August 2024](https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en). Amended by Regulation (EU) 2026/1744 of 8 July 2026 “as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)”, *Official Journal*, L series, 24 July 2026, [EUR-Lex text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744). The Commission’s proposal was COM(2025) 836, published on [19 November 2025](https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal). Current article texts were read in the European Commission’s [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113) and the [EUR-Lex consolidated text as at 27 July 2026](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng/pdf). Commission guidance: [AI Literacy – Questions & Answers](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), page last updated 26 November 2026.
+
+**Access and design:** This is law, not research: it reports no participants or outcomes. Inspected were the opening of the 2024 Regulation on EUR-Lex; the EUR-Lex text of Regulation 2026/1744, including recital 40 and the point replacing Article 4, in a copy that ended before the operative amendment to Article 113 and the final article; the Service Desk pages for Article 4, Article 113 and Annex III; the consolidated PDF for Article 3(56) and Article 5(1)(f); a [European Parliamentary Research Service (EPRS) briefing](https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782651/EPRS_BRI%282026%29782651_EN.pdf) of June 2026 describing the proposal; and the Commission’s Q&A. The original 2024 wording of Article 4 and Article 113 was not inspected and is not quoted here. Regulation 2026/1744’s own entry-into-force date was not read; the consolidated version is dated 27 July 2026 and lists it as its only amendment. No amendment to Annex III point 3 was found in the parts of Regulation 2026/1744 that were read, but not every part was read. Several law-firm summaries were seen only in search results and are not relied on. Dux does not give legal advice.
+
+**What the text says about education:**
+- **Emotion recognition:** Article 5(1)(f) prohibits placing on the market, putting into service for this purpose, or using “AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons”. Article 5 is in Chapter II, which has applied since 2 February 2025.
+- **High-risk uses in education:** Annex III point 3 lists four uses as high-risk: AI systems intended to determine access or admission to, or assign people to, educational and vocational training institutions at all levels; to evaluate learning outcomes, “including when those outcomes are used to steer the learning process”; to assess the appropriate level of education an individual will receive or can access; and to monitor and detect prohibited behaviour of students during tests.
+- **When the high-risk rules apply:** as amended, Article 113 applies Chapter III, Sections 1 to 3, from 2 December 2027 for Annex III systems and from 2 August 2028 for Annex I systems. Recital 40 of Regulation 2026/1744 states the same dates. The EPRS briefing says the original high-risk date was 2 August 2026.
+- **AI literacy:** Article 1, point (5), of Regulation 2026/1744 replaced Article 4. Providers and deployers “shall take measures to support the development of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf”, taking account of their knowledge and experience, the context of use and the people on whom the systems are used. The new text adds: “This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.” The Commission and Member States are to support this, and the European AI Board is to adopt recommendations “taking into account European competence frameworks”.
+- **Definition:** Article 3(56), unchanged, defines AI literacy as the “skills, knowledge and understanding” that let providers, deployers and affected persons make an informed deployment of AI systems and “gain awareness about the opportunities and risks of AI and possible harm it can cause”.
+- **Commission guidance on Article 4:** the Q&A says “There is no need for a certificate”, that Article 4 has applied since 2 February 2025, and that national market surveillance authorities supervise and enforce the rules from 2 August 2026. It also says the Article 4 amendments “entered into force in mid-July 2026”, which does not match the Official Journal publication date of 24 July 2026; treat that phrase as loose wording.
+
+**What changed between proposal and law:** the EPRS briefing describes the proposal as replacing the mandatory AI-literacy obligation with promotion by the Commission and Member States, and as tying the high-risk dates to the availability of standards, with backstop dates of 2 December 2027 and 2 August 2028. The adopted text keeps an obligation on providers and deployers in the softer “support the development” form and fixes those two dates. This comparison is drawn from the briefing and the adopted text; the proposal’s own text was not inspected.
+
+**Limits:** The Act applies in the European Union and to systems placed on its market; it is not a statement of law elsewhere. Whether a particular school tool is high-risk depends on its intended purpose and on classification rules not reviewed here, so a general-purpose chatbot used in class is not thereby an Annex III system. Article 4 concerns the staff of providers and deployers, not a curriculum requirement for pupils. National implementing laws, penalties, harmonised standards and Commission guidelines vary and change; recheck the consolidated text before relying on any date or wording.
+
+<a id="s36"></a>
+
+### S36 — US teachers' and principals' AI use, 2023–24
+
+**Source:** Julia H. Kaufman, Ashley Woo, Joshua Eagan, SoHyun Sabrina Lee and Emma B. Kassan, *Uneven Adoption of Artificial Intelligence Tools Among U.S. Teachers and Principals in the 2023–2024 School Year*, RAND Corporation, RR-A134-25, 11 February 2025, [doi:10.7249/RRA134-25](https://doi.org/10.7249/RRA134-25); [report page](https://www.rand.org/pubs/research_reports/RRA134-25.html); [PDF](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA100/RRA134-25/RAND_RRA134-25.pdf).
+
+**Access and design:** The report page and selected sections of the PDF were inspected: data and methods, findings and limitations. Two cross-sectional surveys, both fielded in spring 2024 about the 2023–24 school year and weighted to be nationally representative:
+- **Teachers:** the American Instructional Resources Survey, through RAND’s American Teacher Panel, completed by 9,126 teachers. The AI analysis covers English language arts (ELA), mathematics and science teachers, including general elementary teachers.
+- **Principals:** a survey within the American Mathematics Educator Study, through the American School Leader Panel, completed by 3,631 principals.
+- **Definitions:** the teacher question counted chatbots, adaptive learning systems and virtual assistants as AI tools. The principal survey gave no definition.
+- **Not reported in the sections read:** response rates and a single margin of error. Results are shown with 95% confidence intervals and no adjustment for multiple comparisons.
+- **Funding and review:** funded by the Gates Foundation, the Charles and Lynn Schusterman Family Foundation and the Walton Family Foundation. RAND describes a quality-assurance process; the report is not described as peer-reviewed.
+
+**Finding:**
+- **Teachers:** one-quarter of ELA, mathematics and science teachers said they used AI tools for instructional planning or teaching. Almost 40% of ELA or science teachers did so, against about 20% of general elementary or mathematics teachers. Secondary teachers were about twice as likely as elementary teachers to use them, and teachers in lower-poverty schools were more likely to than those in higher-poverty schools.
+- **Principals:** 58% said they used AI products or tools in their jobs.
+- **Guidance:** 18% of principals said their school or district had provided policy or guidance on AI, and 23% said guidance was being developed. Principals in the highest-poverty schools were about half as likely as those in the lowest-poverty schools to report guidance (13% versus 25%).
+
+All measures are self-reports, and respondents may define AI differently. The teacher sample excludes other subjects. The report notes that the data say nothing about whether AI use improves learning. A separate figure on weekly use applies only to teachers who already used AI and should not be read as overall use.
+
+<a id="s37"></a>
+
+### S37 — AI use and guidance in US schools, 2024–25
+
+**Source:** Christopher Joseph Doss, Robert Bozick, Heather L. Schwartz, Lisa Chu, Lydia R. Rainey, Ashley Woo, Justin Reich and Jesse Dukes, *AI Use in Schools Is Quickly Increasing but Guidance Lags Behind: Findings from the RAND Survey Panels*, RAND Corporation, RR-A4180-1, 30 September 2025, [doi:10.7249/RRA4180-1](https://doi.org/10.7249/RRA4180-1); [report page](https://www.rand.org/pubs/research_reports/RRA4180-1.html); [PDF](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4100/RRA4180-1/RAND_RRA4180-1.pdf).
+
+**Access and design:** The report page and the PDF’s key findings, data sources, figures and limitations were inspected. The report combines several cross-sectional, weighted surveys from RAND’s panels. They are different samples, so figures from different groups are not one survey:
+- **Students:** 1,261 middle and high school students (January–February 2025) and 852 (February–March 2025), American Youth Panel.
+- **Parents:** 984 parents of 12–17-year-olds (February–March 2025), American Parent Panel.
+- **Teachers:** 967 K–12 public school teachers of all subjects (October 2024), and 8,601 ELA, mathematics and science teachers (April–June 2025), American Teacher Panel.
+- **Principals:** 3,668 principals (March–April 2025), American School Leader Panel.
+- **District leaders:** 289 (October–November 2024) and a separate 232 (March–May 2025), American School District Panel. Different figures use the two samples.
+- **Not reported:** response rates. Charts show 95% confidence intervals.
+- **Funding and review:** funded by gifts from RAND supporters and income from operations; RAND quality assurance, not described as peer review.
+
+**Finding:**
+- **Use:** 54% of students and 53% of ELA, mathematics and science teachers said they used AI for school in 2025: 41% of middle and 61% of high school students. Among teachers, elementary teachers were least likely to (42%). The report describes increases of more than 15 points on surveys one to two years earlier, but the earlier questions were worded differently.
+- **Policies:** 45% of principals reported school or district policies or guidance on AI use in schools. 34% of teachers reported school or district policies on AI and academic integrity.
+- **Instruction:** over 80% of students said teachers had not explicitly taught them how to use AI for schoolwork.
+- **Worries:** half of students said they were worried about being falsely accused of using AI to cheat. 61% of parents, 48% of middle school students and 55% of high school students agreed that greater AI use will harm critical-thinking skills, against 22% of district leaders. (The key findings omit the word “percent” after some of these numbers; the figure shows them as percentages.)
+
+The report’s limitations note that all measures are self-reports subject to social desirability, that respondents define AI differently, that district interviews were a small convenience sample, and that comparisons across differently worded surveys are hard. The survey does not measure learning, and the share reporting a “policy” depends on what each respondent counts as one.
+
+<a id="s38"></a>
+
+### S38 — US students' homework use of AI, December 2025
+
+**Source:** Heather L. Schwartz and Melissa Kay Diliberti, *More Students Use AI for Homework, and More Believe It Harms Critical Thinking: Selected Findings from the American Youth Panel*, RAND Corporation, RR-A4742-1, 17 March 2026, [doi:10.7249/RRA4742-1](https://doi.org/10.7249/RRA4742-1); [report page](https://www.rand.org/pubs/research_reports/RRA4742-1.html); [PDF](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4742-1/RAND_RRA4742-1.pdf).
+
+**Access and design:** The report page and the PDF’s methods, findings and caveats were inspected. A web survey of the American Youth Panel, part of the RAND American Life Panel, fielded 4 December 2025 to 5 January 2026:
+- **Sample:** 2,420 enrolled young people aged 12 to 29 were invited and 1,214 completed it: 184 in middle school, 738 in high school and 292 in college. The headline figures therefore include college students, not only school pupils.
+- **Weighting:** weighted to represent enrolled youth in the United States by gender, race and ethnicity, grade level and region. No margin of error was found.
+- **Earlier waves:** February 2025 and May 2025, both of ages 12 to 21. The report’s table and figures give different sample sizes for those waves, and the difference is not explained.
+- **Caveats stated:** no significance testing across survey waves and no multiple-comparison correction, because the study is exploratory.
+- **Funding and review:** funded by the Gates Foundation; RAND quality assurance, not described as peer review.
+
+**Finding:**
+- **Homework use:** in answer to “Do you use AI help (like chatbots) for your homework?”, the share saying yes rose from 48% in May 2025 to 62% in December 2025. The authors attribute the rise mainly to middle and high school students.
+- **Critical thinking:** 67% agreed that the more students use AI for schoolwork, the more it will harm their critical-thinking skills, up from 54% in February 2025.
+- **Rules and checking:** about one-third of middle school, high school and college students said their school had a schoolwide rule on AI help for homework. Only 17% of middle schoolers said their teachers were definitely checking for AI use.
+
+Because significance across waves was not tested, the change from 48% to 62% is a reported difference, not an established trend. These are self-reports; the survey does not measure learning or whether use was permitted.
+
+<a id="s39"></a>
+
+### S39 — A meta-analysis of experiments with ChatGPT, and its critics
+
+**Source:** Ruiqi Deng, Maoli Jiang, Xinlu Yu, Yuyan Lu and Shasha Liu, “Does ChatGPT enhance student learning? A systematic review and meta-analysis of experimental studies,” *Computers & Education* 227, 105224, April 2025 (available online 12 December 2024), CC BY, [doi:10.1016/j.compedu.2024.105224](https://doi.org/10.1016/j.compedu.2024.105224).
+
+**Access and design:** Crossref metadata and the publisher-formatted open-access text, in a copy hosted on Academia.edu, were inspected; ScienceDirect refused automated access, so the copy’s match to the version of record was judged from its publisher header and dates, not checked directly. Crossref lists no correction or retraction. This is a systematic review and meta-analysis of other studies; it has no participants of its own.
+- **Search:** EBSCOhost, IEEE Xplore, PsycINFO, Scopus and Web of Science, up to 31 August 2024.
+- **Inclusion:** English-language experimental or quasi-experimental studies from December 2022 onward that used ChatGPT in the intervention. 69 studies were included in the review and 62 meta-analysed.
+- **Units:** effect sizes per outcome, not studies or students: 51 for academic performance, 20 for affective-motivational states, 15 for higher-order thinking, 7 for self-efficacy and 4 for mental effort.
+- **Included studies:** sample sizes ranged from 18 participants, with an average of 106. Only 5 of the 62 studies reported a power analysis. Nine allowed ChatGPT during the post-intervention assessment and 33 did not say. Quality scores on the Standard Quality Assessment Criteria ranged from 0.50 to 0.89, mean 0.68.
+
+**Finding:** The random-effects pooled effect on academic performance was g+ = 0.712 (95% CI 0.497 to 0.926), with heterogeneity I² of about 92%. The authors report positive pooled effects for affective-motivational states (0.881) and higher-order thinking (0.703), a non-significant effect for self-efficacy, and lower mental effort (−0.675). Publication bias was detected for academic performance; the trim-and-fill adjustment moved the estimate upward, to 0.881. Interventions of one to four weeks showed larger effects than longer ones. The authors raise the low rate of power analysis and the possibility of novelty effects.
+
+**Later critiques:** Two later papers question what these pooled effects mean.
+- **J. Weidlich, D. Gašević, H. Drachsler and P. Kirschner,** “ChatGPT in Education: An Effect in Search of a Cause,” *Journal of Computer Assisted Learning* 41(5), e70105, published online 12 August 2025, [doi:10.1111/jcal.70105](https://doi.org/10.1111/jcal.70105). Only its Crossref record and abstract were inspected. Using this meta-analysis as a case, it reports that “only a small minority” of studies met its three design requirements and concludes that observed gains “cannot, at this time, be confidently attributed to ChatGPT”.
+- **Alyssa P. Lawson, Amedee Marchand Martella, Joshua Weidlich, Miriam Mulders and Josef Buchner,** “Color me confounded: A critical analysis of media comparisons on ChatGPT in education,” *Computers & Education* 254, 105701, December 2026 issue, [doi:10.1016/j.compedu.2026.105701](https://doi.org/10.1016/j.compedu.2026.105701), read in a pre-proof copy. It recodes the comparisons in this meta-analysis and reports that 41 (65.08%) had direct measures of learning and 11 (17.46%) had matched instructional methods.
+
+A pooled effect across highly varied, short and often small studies, many with comparison groups that differ in more than ChatGPT, does not establish how much ChatGPT itself improves learning. It says nothing about unassisted performance where ChatGPT was available at test. The critiques are themselves arguments about study design, not new trials.
+
+<a id="s40"></a>
+
+### S40 — A retracted meta-analysis of ChatGPT and learning
+
+**Source:** Jin Wang and Wenxiang Fan, “The effect of ChatGPT on students’ learning performance, learning perception, and higher-order thinking: insights from a meta-analysis,” *Humanities and Social Sciences Communications* 12, 621, published online 6 May 2025, [doi:10.1057/s41599-025-04787-y](https://doi.org/10.1057/s41599-025-04787-y). **Retracted** on 22 April 2026: [retraction notice, doi:10.1057/s41599-026-07310-z](https://doi.org/10.1057/s41599-026-07310-z).
+
+**Access and design:** The Crossref record for the article, including its retraction metadata, and the [RePEc abstract](https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-04787-y.html) were inspected. The publisher’s article and notice pages returned errors and were not read. Crossref now gives the title as “RETRACTED ARTICLE: …” and records an update of type “retraction”, dated 22 April 2026, deposited by the publisher and listed by Retraction Watch (record 70475). The wording of the notice was seen only in secondary copies, which report that the editor retracted the article over concerns about discrepancies in the meta-analysis. A critique by Magnus Ingebrigtsen and Marko Lukic, “Substantial Errors Invalidate the Conclusion from Wang and Fan (2025) About ChatGPT and Learning Outcomes,” [doi:10.31234/osf.io/wgu56](https://doi.org/10.31234/osf.io/wgu56), a PsyArXiv preprint first posted in July 2025, was seen through its Sciety listing; it reports data-extraction errors, inconsistent reporting and analytical problems.
+
+**What it claimed:** The abstract described a meta-analysis of 51 studies published between November 2022 and February 2025, with a large positive effect on learning performance (g = 0.867) and moderate effects on learning perception (0.456) and higher-order thinking (0.457).
+
+These figures should not be cited as evidence. The record is kept because the article was widely circulated before its retraction, and because it shows why a single pooled effect, however large, needs checking against the studies it combines. See S39 for a meta-analysis that has not been retracted and for its own limits.
+
+<a id="s41"></a>
+
+### S41 — Young children reading with a scripted voice assistant
+
+**Source:** Two linked studies by Ying Xu and colleagues. (1) Ying Xu, Dakuo Wang, Penelope Collins, Hyelim Lee and Mark Warschauer, “Same benefits, different communication patterns: Comparing Children’s reading with a conversational agent vs. a human partner,” *Computers & Education* 161, 104059, February 2021, [doi:10.1016/j.compedu.2020.104059](https://doi.org/10.1016/j.compedu.2020.104059); [eScholarship copy](https://escholarship.org/content/qt7544r8x5/qt7544r8x5.pdf). (2) Ying Xu, Joseph Aubele, Valery Vigil, Andres S. Bustamante, Young-Suk Kim and Mark Warschauer, “Dialogue with a conversational agent promotes children’s story comprehension via enhancing engagement,” *Child Development* 93(2), e149–e167, March 2022, [doi:10.1111/cdev.13708](https://doi.org/10.1111/cdev.13708); [eScholarship copy](https://escholarship.org/content/qt1rw6t612/qt1rw6t612.pdf).
+
+**Access and design:** The methods, results and limitations of both papers were inspected in the eScholarship copies, which appear to be publisher-formatted; the publisher pages were not reachable. Crossref lists no corrections for either. Both are randomized experiments with real children aged 3 to 6, recruited from five child-care centres in the United States. The 2022 paper describes its intervention as “a one-time, short intervention”. The agent was a Google Home Mini running a fixed script of questions built with Dialogflow. It was not a generative chatbot; data were collected before ChatGPT’s release.
+- **2021 study:** 90 children randomized to three conditions: a human reading the story with no questions (26), a human asking the scripted questions (31), or the agent asking them (33).
+- **2022 study:** 117 children analysed, from 122 recruited, randomized within each centre to a 2 × 2 design: agent or human partner, with or without dialogic questions (agent with questions 33, agent without 27, human with 31, human without 26). Data were collected February to August 2019. The authors describe the children as from higher socioeconomic backgrounds.
+- **Overlap:** the 2022 paper’s group sizes of 33, 31 and 26 match the 2021 paper’s three groups, and both describe five child-care centres. Neither paper, in the sections read, states whether the samples overlap; this note infers that they very likely do. Do not count them as independent confirmations.
+
+**Finding:** In the 2021 study, children who answered questions from the agent (β = 0.44, p = .03) or from a human (β = 0.64, p = .01) showed better immediate story comprehension than children read to without questions, and the agent and human question groups did not differ significantly (β = −0.20, p = .29). Children talking with a human gave longer, more varied and more relevant answers. In the 2022 study, dialogic questioning improved comprehension (β = 0.51, p < .001), while the partner, agent or human, did not have a significant effect (β = −0.14, p = .25).
+
+These are immediate outcomes after one short session, in a sample the authors describe as limited in size and scope. A non-significant difference between agent and human does not establish that they are equivalent. The results concern a scripted device asking pre-written questions in a research session; they do not show what happens when young children use open-ended generative chatbots, at home or over time.
+
+<a id="s42"></a>
+
+### S42 — AI tutor drafts supervised by teachers in UK maths classrooms
+
+**Source:** LearnLM Team, Google, and Eedi, *AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms*, [arXiv:2512.23633v1](https://arxiv.org/abs/2512.23633), submitted 29 December 2025. DOI [10.48550/arXiv.2512.23633](https://doi.org/10.48550/arXiv.2512.23633). About 30 named authors, including Kevin R. McKee, Bibi Groot, Irina Jurenka, Craig Barton and Simon Woodhead. Preprint; no journal reference was listed, and peer review is not established.
+
+**Access and design:** The arXiv abstract page and most of the PDF were inspected; the last few pages were not read. The newest copy of the abstract page seen (October 2026) showed only v1. An exploratory randomized trial on Eedi’s maths platform, run by the developer of the model (Google) and the platform operator (Eedi). Ethical approval came from Google DeepMind’s own review committee. No preregistration and no competing-interests statement were found in the sections read; Eedi lists foundation funders for its research.
+- **Sample and timing:** 165 students in Years 9 and 10 (ages 13–15) at five UK secondary schools, over seven weeks from 13 May to 30 June 2025.
+- **Assignment:** students were randomized to static pre-written hints (91) or tutoring (74). Within tutoring, each session was randomized to an expert human tutor alone or to LearnLM, a generative AI model fine-tuned for teaching, whose drafted messages a human tutor reviewed and could edit before the student saw them.
+- **Tutors:** 17 qualified teachers with tutoring experience.
+- **Units:** students, sessions and messages are distinct; outcomes are measured on later questions within the platform.
+
+**Finding:**
+- **Supervision:** tutors approved 76.4% of LearnLM’s 3,617 drafted messages with no edits or edits of one or two characters; 74.4% were accepted with no edits at all. The authors’ audit found five factual errors (about 0.1% of drafts). A November 2025 press release gave a different approval figure (82.3%); this note uses the preprint’s.
+- **Transfer:** on the first question of the next topic, success was 66.2% after LearnLM-supported sessions, 60.7% after human tutoring alone and 56.2% after static hints. The LearnLM advantage over human tutors was 5.5 percentage points with a 95% credible interval of −1.4 to +12.4, so the data do not rule out no difference.
+- **Correcting mistakes:** after a mistake, both tutoring conditions far outperformed static hints (93.0% LearnLM, 91.2% human, 65.4% hints answering correctly on the second attempt).
+
+Every AI message passed through a qualified teacher, so this is evidence about supervised AI drafting, not about students using an unsupervised chatbot. The authors note that session-level randomization cannot show cumulative effects, that tutors may have learned from the AI’s drafts, and that longer-term learning effects need a different design. The study is short, small and run by the tool’s developers. A larger, preregistered follow-up dated 29 October 2026 was located but not inspected in enough depth to add.
+
+<a id="s43"></a>
+
+### S43 — Two school years of a coaching AI tutor in Tennessee middle schools
+
+**Source:** Philip Oreopoulos and Nina Low, *One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment*, EdWorkingPaper 26-1551, August 2026 (posted 18 August 2026), [doi:10.26300/kner-hv33](https://doi.org/10.26300/kner-hv33); [paper page](https://edworkingpapers.com/ai26-1551). Working paper; not peer-reviewed. Preregistered in the AEA RCT Registry as AEARCTR-0013519.
+
+**Access and design:** The paper page and most of the PDF were inspected: design, results, engagement and limitations; the final pages were not read. The preregistration itself was not inspected. A cluster-randomized trial over the 2024–25 and 2025–26 school years in 18 middle schools in one Tennessee district, in maths intervention (“response to intervention”) blocks of 25 to 40 minutes that below-grade-level students in grades 6 to 8 already attended, led by an intervention specialist or teacher.
+- **Assignment:** within each school, the number of treated grades and then the grades themselves were drawn at random, giving 53 grade-within-school clusters: 28 treated and 25 control.
+- **Conditions:** treated grades used Khan Academy with Khanmigo, set to coach rather than give answers. Control grades continued their usual intervention practice, including teacher-led work and maths software without conversational AI.
+- **Outcome:** end-of-term NWEA MAP mathematics scores. The state test, a registered co-primary outcome, is not yet reported.
+- **Exclusions:** schools were dropped from the planned sample, including one where staff reassigned students across grades against the random assignment.
+- **Units:** clusters, students and student-terms are distinct; the analysis uses 6,902 student-term observations.
+- **Funding:** the Smith Richardson Foundation and public research funders. Khan Academy provided platform data under a data-sharing agreement and helped arrange the district partnership.
+
+**Finding:** Assignment raised MAP scores by 1.26 national percentile ranks per term (standard error 0.60), about 0.04 standard deviations; the wild cluster bootstrap p-value was 0.051, at the edge of conventional significance. The authors put this at about 0.06 to 0.08 standard deviations over a school year, and 0.14 for a full year of active participation, and say the gains resemble those from Khan Academy practice without AI. 96% of students tried Khanmigo, but the median student messaged it on about a third of the days they practised, and in 17% of practice sessions in which they made a mistake. The authors conclude that engagement, not access, was the binding constraint.
+
+Because the whole package was assigned together, the design cannot isolate Khanmigo’s own contribution, and the authors note that 18 schools is a small number of clusters for their statistical methods. The result concerns supervised use in remedial maths blocks in one district, on one test, with state-test results still to come.
