@@ -14,11 +14,15 @@ A spring 2026 Common Sense Media survey of 1,204 children aged 9 to 17 used a br
 
 In a spring 2025 Gallup and Walton Family Foundation survey of 2,232 US public school teachers, six in ten reported using AI for work. Weekly users estimated saving 5.9 hours a week, a figure the report extrapolates to “six weeks a year”. Only 19% said their school had an AI policy, and 68% had received no AI training. [S33](07-source-records.md#s33) The time figure is teachers’ own estimate. In a randomized programme for teachers in Peru, measured time savings across seven tasks were not significant. [S16](07-source-records.md#s16) Time savings are contested and measured in different ways.
 
+## Students, teachers and principals in RAND's panels
+
+RAND’s survey panels give a second, larger view of US schools. In spring 2024, a quarter of English, maths and science teachers said they used AI tools for planning or teaching, and 58% of principals used AI in their jobs; only 18% of principals said their school or district had given guidance on AI, and principals in the highest-poverty schools were about half as likely as those in the lowest-poverty schools to say so. [S36](07-source-records.md#s36) By spring 2025, 54% of students and 53% of those teachers said they used AI for school. 45% of principals reported policies or guidance, yet over 80% of students said no teacher had explicitly taught them how to use AI for schoolwork, and half worried about being falsely accused of cheating with it. [S37](07-source-records.md#s37) In December 2025, 62% of young people from middle school to college said they used AI help for homework, against 48% in May 2025, and 67% agreed that more AI use for schoolwork will harm critical thinking. [S38](07-source-records.md#s38) The questions, samples and definitions change between these reports, and the last includes college students, so the rising numbers are reported differences, not one measured trend.
+
 ## Reading survey figures
 
 - Check who was asked, when, and exactly what the question said.
 - “Ever used” is not “uses often”; “AI” may include search summaries; a named product is not every chatbot.
-- Surveys that share a panel are not independent confirmation of each other.
+- Surveys that share a panel are not independent confirmation of each other. A 2026 Walton–Gallup teacher survey, for example, drew on RAND’s American Teacher Panel. [S33](07-source-records.md#s33)
 - Self-reports of time saved, cheating by others or difficulty without AI are perceptions, not measurements.
 
 These surveys are all from the United States. Use elsewhere, and its effects on learning, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).

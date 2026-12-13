@@ -27,7 +27,7 @@ The tools draw on the library and add no new claims. The homepage and every libr
 
 ## Research library
 
-The library contains twenty-eight topical chapters, one annotated source catalogue with thirty-four individual source notes, a method and explicit gaps. Source notes distinguish experiments from surveys and institutional guidance, report access limitations, and keep paper versions apart. Original third-party publications are linked, not redistributed. Each page has an “On this page” list where useful, section links, reading time, previous and next links, and links between chapters and the sources they cite. The catalogue has full-text search, type and topic filters, and sorting.
+The library contains thirty-two topical chapters, one annotated source catalogue with forty-three individual source notes, a method and explicit gaps. Source notes distinguish experiments from surveys and institutional guidance, report access limitations, and keep paper versions apart. Original third-party publications are linked, not redistributed. Each page has an “On this page” list where useful, section links, reading time, previous and next links, and links between chapters and the sources they cite. The catalogue has full-text search, type and topic filters, and sorting.
 
 - `index.html`, `styles.css`, `site.js`: the hand-written homepage, its stylesheet and its tools.
 - `origin.html`: the August 13, 2023 origin post, copied verbatim, with a link to the original on Facebook.
@@ -35,9 +35,10 @@ The library contains twenty-eight topical chapters, one annotated source catalog
 - `library/`: generated static pages, stylesheet, and browser-local search and filters.
 - `404.html`: generated not-found page with absolute links.
 - `tools/build_library.py`: deterministic generator, Python standard library only. It also stamps every stylesheet and script link with a content hash (`?v=`), so a deploy never pairs new HTML with an asset a browser cached earlier.
-- `tools/check_library.py`: links and anchors, unique IDs, one h1 per page, no inline style or script, current asset versions, sequential source records, the catalogue controls and the homepage tools.
+- `tools/check_library.py`: links and anchors, unique IDs, one h1 per page, no inline style or script, current asset versions, sequential source records, the catalogue controls, the homepage tools, and that no page links to a file that is not published.
+- `tools/stage_site.py`: copies only the public site (`index.html`, `origin.html`, `404.html`, `styles.css`, `site.js`, `assets/`, `library/`) into a folder for publishing.
 - `.github/workflows/site-check.yml`: rebuilds and checks the site on every pull request and push to `main`, and fails if committed pages differ from a fresh build.
-- `.github/workflows/pages.yml`: publishes the repository root to GitHub Pages on pushes to `main`.
+- `.github/workflows/pages.yml`: on pushes to `main`, runs the same checks and, only if they pass, publishes the staged site to GitHub Pages.
 
 ## Preview and validate
 
@@ -47,4 +48,4 @@ python tools/check_library.py
 python -m http.server 8000
 ```
 
-Visit `http://localhost:8000/`. Before publication review desktop and mobile layouts, motion controls, the homepage tools, library search, source links and the exact research wording. Recheck current laws, product terms and research versions when used. All site files, including research Markdown and tools, would be public through the current root-upload workflow. The library has no accounts, analytics or third-party runtime dependencies.
+Visit `http://localhost:8000/`. Before publication review desktop and mobile layouts, motion controls, the homepage tools, library search, source links and the exact research wording. Recheck current laws, product terms and research versions when used. The published site contains only the files listed for `tools/stage_site.py`; the research Markdown, tools and workflows are not served from GitHub Pages, though they remain visible in the public repository. The library has no accounts, analytics or third-party runtime dependencies.

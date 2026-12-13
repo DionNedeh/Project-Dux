@@ -1,6 +1,6 @@
 # Project Dux research library
 
-Research snapshot: 12 November 2026. This library examines learning about AI, learning with AI, learning without it, and conditions for safe and equitable education. The corpus is a starting foundation, not an exhaustive or systematic review. Read source notes for design, access and limits; policy guidance is not trial evidence. Findings from particular populations, models and tasks should not be generalized to every learner.
+Research snapshot: 12 November 2026, with a third review round on 13 December 2026. This library examines learning about AI, learning with AI, learning without it, and conditions for safe and equitable education. The corpus is a starting foundation, not an exhaustive or systematic review. Read source notes for design, access and limits; policy guidance is not trial evidence. Findings from particular populations, models and tasks should not be generalized to every learner.
 
 ## Research chapters
 
@@ -33,5 +33,9 @@ Research snapshot: 12 November 2026. This library examines learning about AI, le
 - [26 — AI tutoring in lower-income settings](26-tutors-in-lower-income-settings.md)
 - [27 — Detection, trust and assessment design](27-detectors-and-assessment-design.md)
 - [28 — How AI is being used: what surveys show](28-what-surveys-show.md)
+- [29 — The EU AI Act and education](29-eu-ai-act-and-education.md)
+- [30 — Pooled effects: reading meta-analyses of AI and learning](30-reading-meta-analyses.md)
+- [31 — AI tutors in school: oversight and engagement](31-tutors-oversight-and-engagement.md)
+- [32 — Young children and talking machines](32-young-children-and-voice-assistants.md)
 
 The Markdown chapters are the source of the public HTML pages. `python tools/build_library.py` regenerates them; `python tools/check_library.py` verifies local links and anchors, IDs, one h1 per page, versioned assets, sequential source records, the catalogue controls, the homepage tools and key original page content. There is no collection of user inputs or third-party runtime script.
