@@ -113,6 +113,12 @@ for expected_text in ['An abstract open book with a growing stem', 'What am I tr
                       'Spencer Hinson', 'Pause motion', 'library/index.html', 'Content-Security-Policy']:
     if expected_text not in index:
         errors.append(f'home missing {expected_text}')
+findings = index[index.find('<!-- FINDINGS:START -->'):index.find('<!-- FINDINGS:END -->')]
+dates = re.findall(r'<time datetime="([^"]+)"', findings)
+if not dates:
+    errors.append('home dated findings missing')
+elif dates != sorted(dates):
+    errors.append('home dated findings are not in date order')
 if 'A visual draft for discussion' in index:
     errors.append('draft label remains')
 

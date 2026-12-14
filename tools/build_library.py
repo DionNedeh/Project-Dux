@@ -11,10 +11,19 @@ ROOT = Path(__file__).resolve().parents[1]
 RESEARCH, OUT = ROOT / 'research', ROOT / 'library'
 FILES = sorted(RESEARCH.glob('[0-9][0-9]-*.md'))
 SNAPSHOT = '12 November 2026'
-# Later review rounds: pages they added carry their own date; pages they changed say so.
-UPDATED = '13 December 2026'
-ADDED_LATER = {'29', '30', '31', '32'} | {f's{n}' for n in range(35, 44)}
-CHANGED_LATER = {'06', '07', '28'}
+# Later review rounds, oldest first: (date, pages added, pages changed). A page carries the date
+# of the round that added it, or the snapshot date; if a later round changed it, it says so.
+ROUNDS = [
+    ('13 December 2026', {'29', '30', '31', '32'} | {f's{n}' for n in range(35, 44)}, {'06', '07', '28'}),
+    ('14 December 2026', {'33', '34', '35', '36'} | {f's{n}' for n in range(44, 50)}, {'06', '07', '28'}),
+]
+UPDATED = ROUNDS[-1][0]
+
+
+def page_date(key):
+    added = next((d for d, a, _ in ROUNDS if key in a), SNAPSHOT)
+    changed = [d for d, _, c in ROUNDS if key in c and d != added]
+    return f'{added}, updated {changed[-1]}' if changed else added
 BASE_URL = '/Project-Dux/'
 
 TOPICS = {
@@ -23,7 +32,8 @@ TOPICS = {
     '12': 'evidence', '13': 'access', '14': 'safety', '15': 'literacy', '16': 'evidence', '17': 'teaching',
     '18': 'children', '19': 'teaching', '20': 'literacy', '21': 'adult', '22': 'evidence', '23': 'children',
     '24': 'independence', '25': 'independence', '26': 'access', '27': 'assessment', '28': 'evidence',
-    '29': 'safety', '30': 'evidence', '31': 'teaching', '32': 'children',
+    '29': 'safety', '30': 'evidence', '31': 'teaching', '32': 'children', '33': 'teaching', '34': 'access',
+    '35': 'assessment', '36': 'children',
 }
 SOURCE_TOPICS = {
     '01': 'independence', '02': 'literacy', '03': 'teaching', '04': 'children', '05': 'children', '06': 'children',
@@ -33,6 +43,7 @@ SOURCE_TOPICS = {
     '26': 'independence', '27': 'evidence', '28': 'access', '29': 'assessment', '30': 'assessment', '31': 'children',
     '32': 'children', '33': 'teaching', '34': 'children', '35': 'safety', '36': 'teaching', '37': 'children',
     '38': 'children', '39': 'evidence', '40': 'evidence', '41': 'children', '42': 'teaching', '43': 'teaching',
+    '44': 'teaching', '45': 'independence', '46': 'access', '47': 'teaching', '48': 'assessment', '49': 'children',
 }
 LABELS = {
     'evidence': 'Reading evidence', 'literacy': 'AI literacy', 'teaching': 'Teaching',
@@ -202,9 +213,8 @@ def main():
         h1_end = body.find('</h1>') + len('</h1>')
         body = body[:h1_end] + meta + toc(heads) + body[h1_end:] + pager(prev, nxt)
         key = ('s' if item['kind'] == 'source' else '') + item['number']
-        date = (UPDATED if key in ADDED_LATER else
-                f'{SNAPSHOT}, updated {UPDATED}' if key in CHANGED_LATER else SNAPSHOT)
-        (OUT / item['path']).write_text(page(item['title'], body, item['label'], css, date=date), encoding='utf-8')
+        (OUT / item['path']).write_text(page(item['title'], body, item['label'], css, date=page_date(key)),
+                                        encoding='utf-8')
 
     # Search data first: the catalogue references it with a content hash.
     search = [{'path': i['path'], 'title': i['title'], 'kind': i['kind'], 'topic': i['topic'],
@@ -224,7 +234,7 @@ def main():
     sources = len(items) - chapters
     body = ('<p class="eyebrow">The Project Dux research library</p><h1>Go deeper. <em>Keep the learner in view.</em></h1>'
             '<p class="lead">Explore studies, guidance, learning ideas and the questions they leave open. Search the full text or start with a reading path.</p>'
-            f'<p class="note">A targeted collection, not a systematic review. Research snapshot: {SNAPSHOT}, with a third review round on {UPDATED}. '
+            f'<p class="note">A targeted collection, not a systematic review. Research snapshot: {SNAPSHOT}, with later review rounds up to {UPDATED}. '
             f'{chapters} chapters and {sources} individual source notes. <a href="06-method-and-questions.html">How to read the evidence</a></p>'
             '<div class="reading-paths"><a href="20-literacy-across-ages.html"><span>Start with understanding</span><strong>AI literacy across ages →</strong></a>'
             '<a href="03-learning-and-independence.html"><span>Start with the learner</span><strong>Learning and independence →</strong></a>'
