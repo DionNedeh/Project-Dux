@@ -1,6 +1,6 @@
 # Annotated source records
 
-Research snapshot: 12 November 2026. Source access describes the material actually inspected, not an assertion that unavailable material is absent. Counts refer to the units named. Records S23 to S34 were added in a second review round on the same date: S23 to S28 on learning, effort and tutoring, and S29 to S34 on assessment and on how AI is used in schools. At that time two further candidates, the EU AI Act’s education provisions and two RAND survey reports, were not added because their official texts could not be inspected. Records S35 to S43 were added in a third review round on 13 December 2026: S35 on the EU AI Act as amended in 2026, S36 to S38 on RAND surveys of AI use in US schools, S39 and S40 on two meta-analyses, one of them retracted, S41 on young children and a scripted voice assistant, and S42 and S43 on two newer tutoring trials. Their access dates are 13 December 2026.
+Research snapshot: 12 November 2026. Source access describes the material actually inspected, not an assertion that unavailable material is absent. Counts refer to the units named. Records S23 to S34 were added in a second review round on the same date: S23 to S28 on learning, effort and tutoring, and S29 to S34 on assessment and on how AI is used in schools. At that time two further candidates, the EU AI Act’s education provisions and two RAND survey reports, were not added because their official texts could not be inspected. Records S35 to S43 were added in a third review round on 13 December 2026: S35 on the EU AI Act as amended in 2026, S36 to S38 on RAND surveys of AI use in US schools, S39 and S40 on two meta-analyses, one of them retracted, S41 on young children and a scripted voice assistant, and S42 and S43 on two newer tutoring trials. Their access dates are 13 December 2026. Records S44 to S49 were added in a fourth review round on 14 December 2026: S44 and S45 on two 2026 tutoring experiments, S46 on family income and AI use in the United States, S47 on UK teachers, S48 on official counts of AI misuse in England’s exams, and S49 on young children talking with ChatGPT. Their pages were read between 12 and 14 December 2026, some as stored copies whose dates their notes give.
 
 ## Evidence records
 
@@ -659,3 +659,124 @@ Every AI message passed through a qualified teacher, so this is evidence about s
 **Finding:** Assignment raised MAP scores by 1.26 national percentile ranks per term (standard error 0.60), about 0.04 standard deviations; the wild cluster bootstrap p-value was 0.051, at the edge of conventional significance. The authors put this at about 0.06 to 0.08 standard deviations over a school year, and 0.14 for a full year of active participation, and say the gains resemble those from Khan Academy practice without AI. 96% of students tried Khanmigo, but the median student messaged it on about a third of the days they practised, and in 17% of practice sessions in which they made a mistake. The authors conclude that engagement, not access, was the binding constraint.
 
 Because the whole package was assigned together, the design cannot isolate Khanmigo’s own contribution, and the authors note that 18 schools is a small number of clusters for their statistical methods. The result concerns supervised use in remedial maths blocks in one district, on one test, with state-test results still to come.
+
+<a id="s44"></a>
+
+### S44 — A larger, preregistered trial of supervised AI tutoring in UK maths classrooms
+
+**Source:** LearnLM Team, Google, and Eedi, *Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms*, report dated 29 October 2026, [PDF](https://services.google.com/fh/files/misc/learnlm_oct26.pdf). Core contributors named are Albert Wang, Irina Jurenka, Jonathan Caton and Kevin R. McKee (Google) and Ariella Shulman, Bibi Groot, James Stalley-Moores and Vasco Brazão (Eedi); McKee and Groot led the research. Preregistered in the AEA RCT Registry as AEARCTR-0018079. A company report, not peer-reviewed; no DOI or journal reference was found. It follows the exploratory trial in S42.
+
+**Access and design:** The PDF was read through a fetching service that returned the text in extracts (stored copy dated 13 December 2026); design, results and discussion were inspected and key sentences were checked word for word, but not every page was read. The report says a detailed appendix is still to come, so attrition and the number of students with test scores at both time points could not be checked. The preregistration itself was not inspected. Ethical approval came from Google DeepMind’s own Human Behavioural Research Ethics Committee, and the trial used an opt-out consent process. No statement on funding or competing interests was found in the text read; the authors work for the companies that built the model and run the platform.
+- **Sample and timing:** 1,179 students aged 12 to 15 in 58 maths classes at 10 state-funded secondary schools: six in England, two in Northern Ireland, one in Wales and one in Scotland. Instruction ran from 13 April to 7 July 2026, between seven and ten weeks depending on the school. The largest school was all-boys, and boys were 66.1% of the sample.
+- **Assignment:** individual students, randomized within each class for the whole trial, to one of four kinds of help after a mistake on the Eedi platform: the platform’s standard remediation (220), expert human tutoring (220), AI tutoring with a teaching prompt (368), or AI tutoring with that prompt plus the student’s learning history (371). The AI was a Gemini model, and 58 expert tutors reviewed every message it drafted. The report says “The platform required explicit approval from the tutor before sending any message to the student.”
+- **Outcomes:** three levels, from correcting the mistake and answering the next question on the platform, to an eight-question mid-trial quiz, to Renaissance Star Maths, which the report describes as “an independent, standardised test that many UK schools routinely administer”, taken before and after the trial.
+
+**Finding:**
+- **On the platform:** after a mistake, students answered the next diagnostic question correctly 57.7% of the time with an expert tutor, 56.9% and 56.5% in the two AI arms, and 43.4% with standard remediation. On the first question of the next unit, the figures were 59.1%, 58.4%, 58.3% and 50.5%.
+- **Mid-trial quiz:** 61.8% correct with expert tutors, 62.1% and 63.5% in the AI arms and 59.6% with standard remediation, with overlapping 95% credible intervals.
+- **Standardised test:** compared with standard remediation, the effect on Star Maths was −0.01 and +0.02 standard deviations for the two AI arms (95% credible intervals about −0.15 to +0.16) and −0.09 for expert tutoring (−0.25 to +0.07). No form of tutoring showed a clear gain.
+- **Pace:** tutored students completed fewer study units (median 99 in each AI arm and 77 with expert tutors, against 132 with standard remediation), so they covered fewer topics. The authors write that the slowdown “may thus reflect an early cost”.
+- **Supervision:** tutors approved 94.7% of the AI’s non-superseded drafts without changes (89,406 of 94,385), against 74.4% in the 2025 trial. An audit flagged six drafts, four with maths errors, none of which reached a student.
+- **Exploratory analyses:** under standard remediation, boys gained more than girls on Star Maths (+0.31 SD); the gap was smaller under tutoring. Adjusting for units completed and gender composition moved the AI estimates upward, but their intervals still included zero.
+
+The AI arms matched expert tutoring on the platform’s own measures, but nothing, human or AI, moved the standardised test over one term. The authors attribute this partly to slower coverage and to the gender mix, both from analyses they call exploratory. A platform bug stopped earlier tutoring notes carrying over between sessions, so the “learning history” arm did not receive what it was designed to, and the report says its results should be read with caution. Every AI message passed through an expert, so this remains evidence about supervised drafting, not about students alone with a chatbot.
+
+<a id="s45"></a>
+
+### S45 — An AI tutor inside mastery-based maths practice
+
+**Source:** Philip Oreopoulos, Michael Liut, Alp Sungu and Nina Low, *Making AI Tutoring Productive: Evidence from a Mastery-Based Math Practice Experiment*, EdWorkingPaper 26-1552, Annenberg Institute at Brown University, August 2026 (posted 18 August 2026), [doi:10.26300/01qv-6c22](https://doi.org/10.26300/01qv-6c22); [paper page](https://edworkingpapers.com/ai26-1552); [PDF](https://edworkingpapers.com/sites/default/files/ai26-1552.pdf). Working paper; not peer-reviewed. Preregistered in the AEA RCT Registry as AEARCTR-0018678.
+
+**Access and design:** The paper page and the PDF were read through a fetching service that returned the text in extracts (stored copy dated 13 December 2026); design, tables and limitations were inspected and key sentences checked word for word, but the final pages were not read. The preregistration was not inspected. Funding acknowledged: the Smith Richardson Foundation, SSHRC, NSERC and J-PAL. The platform, NUMI, “was built for this project” by a team mainly of current and recent University of Toronto students, the institution of three of the authors; no conflict-of-interest statement was found in the pages read. The same district and two of the authors also produced S43.
+- **Setting:** Hamilton County Schools in Tennessee, grades 6 to 8, in 20 schools with just under 100 teachers. Practice ran in class from 23 to 27 March 2026.
+- **Assignment:** individual students, randomized at login on three independent factors: which of two topic bundles they practised, AI tutoring or not, and a mastery rule or not. The mastery rule required three correct answers in a row before moving on.
+- **AI and control:** both versions had the same videos, practice items and feedback. Without AI, a wrong answer brought up the worked solution. With AI, students had a guarded tutor: a “Help me get started” first step, a walkthrough after a mistake, and explanations of steps on request. The underlying language model is not named in the pages read.
+- **Sample:** 6,997 students in the practice-week sample and 6,327 who took the delayed test, so about one in ten did not.
+- **Outcome:** a four-item paper-and-pencil test given in class about a week later (30 March to 3 April 2026), with practised and unpractised items.
+
+**Finding:**
+- **Pace:** AI students “progressed more slowly and attempted fewer questions”, completing about one question fewer in the first exercise, and more accurately when they did attempt one.
+- **After a mistake:** among students under the mastery rule, the AI raised the chance that the next attempt was correct by 8.5 percentage points, from a control mean of 31.7%, though it took longer to get there.
+- **Mastery alone:** the rule raised the share reaching three in a row but did not by itself improve the delayed test.
+- **AI alone:** without the mastery rule, AI had no detectable effect on the delayed test (−0.014, standard error 0.034).
+- **Together:** the combination of AI and mastery had a positive interaction on practised items, equivalent to 4.2 percentage points per question (0.085 correct answers out of two, standard error 0.039). There was no difference on unpractised items.
+
+This was one week of practice, measured a week later on four questions, which the authors call “noisy outcome measures”. They say the study “does not estimate effects on course grades, state assessment scores, or longer-run math achievement”, and that NUMI is one platform, so the results may not carry over to other uses of language models. The headline gain appears only in an interaction on practised items, not as a main effect of AI.
+
+<a id="s46"></a>
+
+### S46 — Family income, parents' AI use and teens' homework use, 2025–26
+
+**Source:** Heather L. Schwartz and Melissa Kay Diliberti, *Higher-Income Parents Use AI More and Encourage Their Children to Do the Same*, RAND Corporation, RR-A4742-5, 12 November 2026, [doi:10.7249/RRA4742-5](https://doi.org/10.7249/RRA4742-5); [report page](https://www.rand.org/pubs/research_reports/RRA4742-5.html); [PDF](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4700/RRA4742-5/RAND_RRA4742-5.pdf).
+
+**Access and design:** The report page and the PDF’s findings, methods and limitations were read through a fetching service that returned stored copies (page dated 13 December 2026); key figures were checked word for word. Cross-sectional web surveys from RAND’s panels, part of the RAND American Life Panel:
+- **Parents:** 984 in February 2025 and 1,000 in May 2026, American Parent Panel.
+- **Teens:** aged 12 to 18 and in grades 5 to 12: 1,893 in May 2025 and 1,811 in May 2026. The 2026 teen sample combined 1,044 American Youth Panel members with 767 from the Ipsos KnowledgePanel and oversampled California, Florida, New York and Texas.
+- **Households:** 533 teens matched to 427 parents in the same households in spring 2026. This subsample was not weighted and is not nationally representative.
+- **Income:** self-reported household income in four bands, from under $50,000 to $150,000 or more; the two panels measure income slightly differently.
+- **Testing:** differences by income were tested within each survey at p < 0.05. There were no tests across survey years, because suitable weights were not available, and no correction for multiple comparisons; the authors call the study exploratory. Response rates and margins of error were not found.
+- **Funding and review:** sponsored by the Gates Foundation; RAND quality assurance with human peer reviewers. The report notes that its quality-assurance team used AI tools to suggest writing improvements.
+
+**Finding:**
+- **Parents:** the share using AI for work or personal reasons rose from 54% in February 2025 to 72% in May 2026. The gap between the lowest- and highest-income families grew from 15 to 21 percentage points, which the authors say was driven almost entirely by more frequent use among the highest-income parents.
+- **Teens:** 40% said they used AI help for homework in May 2025 and 49% in May 2026. In 2026, 57% of teens in the highest-income families said so, against 43% in the lowest-income families.
+- **Encouragement:** in May 2026, 56% of parents encouraged their child to use AI for schoolwork to some degree, 24% discouraged all use and 20% had not discussed it. 17% of the highest-income parents encouraged use “wherever possible within school rules”.
+- **Within households:** 63% of teens whose parents used AI frequently used it for homework in at least some classes, against 40% of teens whose parents never used it. Only 25% of teens whose parents said they encouraged use wherever possible perceived that encouragement.
+
+These are associations in cross-sectional data, and the household results come from a small, unweighted subsample; the authors offer the parent-to-teen pattern as a hypothesis. They speculate that if heavy AI use harms learning, teens in higher-income families “may see larger achievement declines”, and say this is “certainly not” guaranteed, since use can also build skills. Neither possibility is measured. The teen figures here (ages 12 to 18) are not comparable with S38’s, which include college students.
+
+<a id="s47"></a>
+
+### S47 — UK teachers' use of generative AI for literacy, 2026
+
+**Source:** Irene Picton, Christina Clark and Milka Lebsie, *Teachers’ use of generative AI to support literacy in 2026*, National Literacy Trust, August 2026, [ERIC full text, ED682715](https://files.eric.ed.gov/fulltext/ED682715.pdf).
+
+**Access and design:** The PDF on ERIC was read through a fetching service that returned a stored copy (dated 6 December 2026); findings and method statements were inspected and key figures checked word for word. The National Literacy Trust is a UK literacy charity; this is its report, not a peer-reviewed paper. No funder is named; the report carries a disclaimer that its views do not necessarily represent those of KPMG UK.
+- **Survey:** the Trust’s Annual Literacy Survey, fielded from early January to early March 2026, reached 2,864 teachers, of whom 2,567 answered the AI questions. How teachers were recruited, which UK nations they taught in, and whether results were weighted were not described in the pages read, so the sample should not be treated as representative.
+- **Interviews:** 17 education professionals in 11 settings in England and Scotland, November 2025 to January 2026.
+- **Comparisons:** with the same survey in 2023, 2024 and 2025. Whether the samples are comparable across years was not described.
+
+**Finding:**
+- **Use:** almost all teachers (99.6%) had heard of generative AI, and of those, 80.6% said they had used it, up from 58.0% in 2025. 62.1% used it weekly or more often.
+- **Purposes:** among teachers using it at least monthly (1,809), 73.2% used it for lesson planning and resources, 46.3% for administration, 39.5% to adapt or differentiate content and 9.1% to support assessment of pupils’ work.
+- **Worry:** 60.1% said they were worried about pupils using AI, up from 43.2% in 2025: 67.7% of secondary and 39.8% of primary teachers.
+- **Critical engagement:** 73.4% agreed that pupils should be taught to engage critically with AI, down from 86.2% in 2025.
+- **Training:** 32.6% said they had received AI training or support through their school (30.2% in 2025).
+
+These are self-reports from teachers who chose to answer a charity’s survey, so the figures describe this sample, not all UK teachers. The survey says nothing about effects on pupils’ learning.
+
+<a id="s48"></a>
+
+### S48 — Proven exam malpractice involving AI in England, summer 2026
+
+**Source:** Ofqual, *Malpractice in GCSE, AS and A Level: summer 2026 exam series*, official statistics, published 10 December 2026, [publication page](https://www.gov.uk/government/statistics/malpractice-in-gcse-as-and-a-level-summer-2026-exam-series); [statistical release](https://www.gov.uk/government/statistics/malpractice-in-gcse-as-and-a-level-summer-2026-exam-series/malpractice-in-gcse-as-and-a-level-summer-2026-exam-series); [background information](https://www.gov.uk/government/statistics/malpractice-in-gcse-as-and-a-level-summer-2026-exam-series/background-information-for-malpractice-in-gcse-as-and-a-level-summer-2026-exam-series).
+
+**Access and design:** The publication page and the statistical release were read through a fetching service that returned stored copies (dated 12 and 13 December 2026); the AI and plagiarism paragraphs were checked word for word. The background document was not read. Ofqual regulates qualifications in England; this is an official count of administrative records, not a survey or an experiment.
+- **What is counted:** proven cases of malpractice in GCSE, AS and A level in England for which a penalty was issued. Cases still open at the data cutoff (230) are not included.
+- **Units:** cases, students and penalties differ; one case can involve several students or carry several penalties, and can appear under more than one offence type.
+- **Rounding:** figures are rounded under Ofqual’s rounding policy for confidentiality.
+- **How AI is recorded:** AI misuse is not a separate offence type; it is counted within plagiarism, which “includes plagiarism including and excluding the misuse of artificial intelligence (AI)”. AI figures are given for 2025 and 2026 only.
+
+**Finding:**
+- **AI misuse:** “In summer 2026, there were 200 cases of plagiarism involving the misuse of AI.” This was 84.9% of all student plagiarism cases and 3.8% of all student malpractice cases, against 100 cases, 75.0% and 2.0% in summer 2025.
+- **All student malpractice:** 5,265 cases with at least one penalty in 2026, up from 5,025 in 2025.
+- **Most common offence:** taking devices such as phones and smartwatches into exams appeared in 46.5% of student cases (2,450).
+- **Scale:** the release gives 18.8 million exam and non-exam assessment components and 1,412,890 students with results in 2026, but advises against turning case counts into rates.
+
+Ofqual notes that “trends over time may be impacted by changes in detection practices, particularly when related to the use of AI”. A doubling of proven cases may reflect more AI use, better detection, more reporting, or all three; it does not measure how much AI misuse actually happened, and undetected misuse is by definition not counted. These figures cover one country’s regulated exams and coursework, not schoolwork in general.
+
+<a id="s49"></a>
+
+### S49 — A brain-imaging comparison of first graders and adults talking with ChatGPT
+
+**Source:** Tzipi Horowitz-Kraus, Yoed N. Kenett, Dafna Link-Sourani, Emeel Ashqar and Rola Farah, “Lower engagement of cognitive control in children on ChatGPT,” *Cerebral Cortex* 36(10), bhag167, published online 6 October 2026, CC BY-NC 4.0, [doi:10.1093/cercor/bhag167](https://doi.org/10.1093/cercor/bhag167).
+
+**Access and design:** The publisher’s article page and a Crossref record were read through a fetching service that returned stored copies (dated 10 and 17 October 2026 respectively); methods, results and limitations were inspected and key sentences checked word for word. Crossref listed no correction or retraction. The authors declare no funding and no conflicts of interest. Ethics approval is reported from the Ministry of Health Helsinki Committee and Schneider’s Hospital Medical Center, and the Technion’s institutional committee. Peer-reviewed.
+- **Participants:** 15 children aged 6 to 7, all first graders (11 boys), and 16 adults (4 men), from average to above-average socioeconomic backgrounds, apparently in Israel. In the version read, the sentence on recruitment still contained unfilled template text (“Participants were recruited via [insert actual channel(s), e.g. …”), so how participants were found is not stated.
+- **Task:** inside an MRI scanner, each person spent five minutes talking aloud with ChatGPT about opening a store of their choice. Children were told they would speak to “the ‘smartest computer in the world,’” while adults were told they would speak to ChatGPT. The model version is not given.
+- **Measures:** functional connectivity within and between seven brain networks during the conversation (fMRI), and creativity measures inside and outside the scanner.
+- **Design:** a comparison between age groups. There was no condition without ChatGPT and no human partner.
+
+**Finding:** Adults showed stronger connectivity within control and attention networks during the conversation, most clearly in the frontoparietal network (F(1,27) = 8.77, p = .006), and stronger connections between several networks, most clearly between the frontoparietal and dorsal attention networks (p < .001). Creativity measured outside the scanner did not differ between the groups. The authors read this as children’s control and attention systems being less integrated during AI-assisted conversation.
+
+The authors themselves note that “no no-ChatGPT (or human-partner) control condition was included”, so the design cannot separate anything specific to ChatGPT from ordinary differences between a 6-year-old’s and an adult’s brain; the title’s “lower engagement … on ChatGPT” describes children compared with adults, not children with ChatGPT compared with children without it. The groups were told different things, conversation length and speech were not controlled, the samples are very small, and the moderation analyses were exploratory. Text and tables disagree in places: the text says children and adults did not differ on general abilities, while Table 1 reports significant differences on matrices and vocabulary, and the text says a frontoparietal–salience result survived correction, while Table 3 lists it at p = .130. Brain connectivity in a five-minute scanner task is not a measure of learning. This is the first study in the library of young children talking with a generative chatbot, and it says very little about what such use does to them.

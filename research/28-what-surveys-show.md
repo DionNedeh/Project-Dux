@@ -18,6 +18,14 @@ In a spring 2025 Gallup and Walton Family Foundation survey of 2,232 US public s
 
 RAND’s survey panels give a second, larger view of US schools. In spring 2024, a quarter of English, maths and science teachers said they used AI tools for planning or teaching, and 58% of principals used AI in their jobs; only 18% of principals said their school or district had given guidance on AI, and principals in the highest-poverty schools were about half as likely as those in the lowest-poverty schools to say so. [S36](07-source-records.md#s36) By spring 2025, 54% of students and 53% of those teachers said they used AI for school. 45% of principals reported policies or guidance, yet over 80% of students said no teacher had explicitly taught them how to use AI for schoolwork, and half worried about being falsely accused of cheating with it. [S37](07-source-records.md#s37) In December 2025, 62% of young people from middle school to college said they used AI help for homework, against 48% in May 2025, and 67% agreed that more AI use for schoolwork will harm critical thinking. [S38](07-source-records.md#s38) The questions, samples and definitions change between these reports, and the last includes college students, so the rising numbers are reported differences, not one measured trend.
 
+## Families and income
+
+In May 2026, 72% of US parents said they used AI, up from 54% fifteen months earlier, and the gap between the lowest- and highest-income families had widened from 15 to 21 percentage points. Among 12- to 18-year-olds, 57% in the highest-income families said they used AI help for homework, against 43% in the lowest-income families. [S46](07-source-records.md#s46) This survey’s 49% for all teens differs from RAND’s 62% the previous December because that figure included college students. See [family income and AI use at home](34-family-income-and-ai-use.md).
+
+## Teachers in the United Kingdom
+
+In early 2026, 80.6% of UK teachers answering the National Literacy Trust’s annual survey who had heard of generative AI said they had used it, up from 58.0% a year earlier, and 60.1% said they were worried about pupils using it. [S47](07-source-records.md#s47) The survey does not describe how teachers were recruited, so it shows the views of those who answered rather than of all UK teachers.
+
 ## Reading survey figures
 
 - Check who was asked, when, and exactly what the question said.
@@ -25,4 +33,4 @@ RAND’s survey panels give a second, larger view of US schools. In spring 2024,
 - Surveys that share a panel are not independent confirmation of each other. A 2026 Walton–Gallup teacher survey, for example, drew on RAND’s American Teacher Panel. [S33](07-source-records.md#s33)
 - Self-reports of time saved, cheating by others or difficulty without AI are perceptions, not measurements.
 
-These surveys are all from the United States. Use elsewhere, and its effects on learning, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).
+Apart from the UK teacher survey, these surveys are all from the United States. Use elsewhere, and effects on learning anywhere, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).
