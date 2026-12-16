@@ -42,4 +42,4 @@ Research snapshot: 12 November 2026, with a third review round on 13 December 20
 - [35 — AI misuse in exams: what official counts show](35-ai-misuse-in-exams.md)
 - [36 — A brain scan of first graders talking to ChatGPT](36-children-chatgpt-brain-imaging.md)
 
-The Markdown chapters are the source of the public HTML pages. `python tools/build_library.py` regenerates them; `python tools/check_library.py` verifies local links and anchors, IDs, one h1 per page, versioned assets, sequential source records, the catalogue controls, the homepage tools and key original page content. There is no collection of user inputs or third-party runtime script.
+The Markdown chapters are the source of the public HTML pages. `python tools/build_library.py` regenerates them; `python tools/check_library.py` verifies local links and anchors, IDs, one h1 per page, versioned assets, sequential source records, the catalogue controls, the homepage tools and key original page content. There is no collection of user inputs or third-party runtime script. Public pages carry an educational-resource notice in the footer.

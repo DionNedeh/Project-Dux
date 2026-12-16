@@ -52,6 +52,18 @@ LABELS = {
 }
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; "
        "object-src 'none'; base-uri 'none'; form-action 'none'")
+# One notice, in the footer of every generated page. index.html and origin.html carry the same words.
+NOTICE = (
+    'Project Dux is mainly an educational resource about learning with and without AI. '
+    'It is general information for learners, families, and educators. '
+    'It is not a school, a product, or a service, and it is not professional educational, legal, medical, or safeguarding advice. '
+    'It does not replace the judgment of a learner’s teachers, caregivers, or school. '
+    'This site does not run accounts or analytics, and nothing you type or choose here is saved by the site or sent to it. '
+    'Names of organizations, studies, and products are used to identify sources. '
+    'Project Dux is not affiliated with them and does not endorse them. '
+    'Third-party texts are linked, not republished, apart from the August 2023 origin post, which is reproduced with its author’s permission. '
+    'If a child is in immediate danger, contact local emergency services.'
+)
 SOURCE_LINK = re.compile(r'07-source-records\.md#s(\d{2})')
 
 
@@ -141,7 +153,9 @@ def page(title, body, kind, css, scripts='', description='Project Dux research o
             '<a href="index.html">Research library</a><a href="06-method-and-questions.html">Our method</a></nav></header>'
             '<main id="main" class="reading"><p class="eyebrow"><a href="index.html">Research library</a> / '
             + html.escape(kind) + ' / ' + date + '</p>' + body + scripts + '</main>'
-            '<footer><span>Project Dux · Learning is a human journey.</span><a href="index.html">Explore the library</a></footer>'
+            '<footer><div class="footer-row"><span>Project Dux · Learning is a human journey.</span>'
+            '<a href="index.html">Explore the library</a></div>'
+            f'<p class="footer-note" id="site-notice">{html.escape(NOTICE)}</p></footer>'
             '</body></html>')
 
 
