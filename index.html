@@ -8,7 +8,7 @@
 <meta name="description" content="Project Dux explores thoughtful approaches to AI and education: learning about AI, learning with it, and keeping room to learn without it.">
 <title>Project Dux — Learning, with intention</title>
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=5f76be55245f">
+<link rel="stylesheet" href="styles.css?v=6bea0d0fabdb">
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -217,13 +217,53 @@
     <div class="eyebrow">What the evidence can tell us / 05</div>
     <div>
       <h2 id="evidence-title">The question matters as much as <em>the tool.</em></h2>
-      <p>Different studies measure different things. These are starting points for reading, with their context and limits close at hand.</p>
+      <p>Different studies measure different things. These are starting points for reading, with their context and limits close at hand. The scene below separates a finished answer from a later try. The sliders separate a percentage from points.</p>
     </div>
   </div>
   <div class="evidence-grid">
     <article><span class="evidence-label">Practice and learning</span><h3>Does support carry over?</h3><p>In one high-school mathematics study, help during practice and performance afterward told different stories. The result is specific to the tools and setting studied.</p><a href="library/source-s01.html">Read the study note ↗</a></article>
     <article><span class="evidence-label">People and tools</span><h3>Who is being supported?</h3><p>One tutoring study tested suggestions for human tutors, while another examined human support for children using a reading platform. Their comparisons are different.</p><a href="library/19-comparing-support.html">Compare the approaches ↗</a></article>
     <article><span class="evidence-label">Learning across ages</span><h3>What is still unknown?</h3><p>Adults, children, educators and families have different goals and needs. The evidence here does not establish a single best approach for everyone.</p><a href="library/20-literacy-across-ages.html">Explore literacy across ages ↗</a></article>
+  </div>
+
+  <div class="tool" id="handoff-tool" aria-labelledby="handoff-title">
+    <div class="tool-head">
+      <h3 id="handoff-title">With help, then without it</h3>
+      <span class="tool-badge" data-kind="guide">Qualitative guide</span>
+    </div>
+    <p class="tool-lede">A made-up learner compares two fractions with a tool, then meets a similar question the next day with the tool closed. Choose the request they send. None of the three is scored, and none is offered as the best.</p>
+    <p class="tool-note">Ordinary fraction arithmetic, written for this page. It is not a result from any study, and it is not a judgment of you. Nothing you choose is saved or sent.</p>
+    <fieldset class="tool-choices" id="handoff-field" hidden>
+      <legend>The request they send</legend>
+      <label class="chip"><input type="radio" name="handoff" value="answer" checked><span>Ask for the answer</span></label>
+      <label class="chip"><input type="radio" name="handoff" value="reason"><span>Offer a reason</span></label>
+      <label class="chip"><input type="radio" name="handoff" value="hint"><span>Ask for a hint</span></label>
+    </fieldset>
+    <div class="handoff-scene">
+      <article class="handoff-panel" aria-labelledby="handoff-now-title">
+        <h4 id="handoff-now-title">With the tool</h4>
+        <p class="handoff-task">Task: Which is larger, 3/4 or 2/3? Show how you know.</p>
+        <blockquote class="handoff-quote" id="handoff-request">“Which is larger, 3/4 or 2/3? Just tell me.”</blockquote>
+        <div class="handoff-reply">
+          <p class="handoff-kicker">Made-up reply</p>
+          <p id="handoff-reply">3/4 is larger than 2/3.</p>
+        </div>
+      </article>
+      <article class="handoff-panel" aria-labelledby="handoff-later-title">
+        <h4 id="handoff-later-title">The next day, tool closed</h4>
+        <p class="handoff-task">Similar question: Which is larger, 5/6 or 4/5? Show how you know.</p>
+        <p class="handoff-blank" id="handoff-later">Not answered in this scene. The reply named a winner and left no method beside it. You do not need to solve the question.</p>
+      </article>
+    </div>
+    <p class="tool-verdict" id="handoff-verdict" aria-live="polite">The reply can be right and still leave the method with the tool. The next question is a different check, and this scene does not show how it would go.</p>
+    <h4>What this scene cannot tell you</h4>
+    <ul>
+      <li>Whether a real learner would answer the second question, or remember the method later.</li>
+      <li>Whether the same gap would show up for another subject, age, language, or tool. The studies in the library are short and specific.</li>
+      <li>Which request is best. A careful plan is not a result, and a correct answer is not proof the idea stayed.</li>
+    </ul>
+    <p class="tool-more">Read more: <a href="library/24-solutions-and-explanations.html">Solutions, explanations and hints →</a></p>
+    <noscript><p class="tool-note">This shows one request: asking which fraction is larger. With JavaScript, the scene also shows a learner who offers a reason that only compares the top numbers, and one who asks for a single hint and plans to try a similar question alone. In each, the later question stays unanswered. A correct first reply is not the same as that later try.</p></noscript>
   </div>
 
   <div class="tool" id="percent-tool" aria-labelledby="percent-title">
@@ -419,6 +459,6 @@
   <div class="footer-row"><div>Project Dux <span class="soft"> / A project by Voelori</span></div><div>Learning is a human journey.</div></div>
   <p class="footer-note" id="site-notice">Project Dux is mainly an educational resource about learning with and without AI. It is general information for learners, families, and educators. It is not a school, a product, or a service, and it is not professional educational, legal, medical, or safeguarding advice. It does not replace the judgment of a learner’s teachers, caregivers, or school. This site does not run accounts or analytics, and nothing you type or choose here is saved by the site or sent to it. Names of organizations, studies, and products are used to identify sources. Project Dux is not affiliated with them and does not endorse them. Third-party texts are linked, not republished, apart from the August 2023 origin post, which is reproduced with its author’s permission. If a child is in immediate danger, contact local emergency services.</p>
 </footer>
-<script src="site.js?v=4c2d8d1fd87f" defer></script>
+<script src="site.js?v=422ec77bdc20" defer></script>
 </body>
 </html>

@@ -236,6 +236,47 @@
   })();
 
   /* ---------------------------------------------------------------- */
+  /* With help, then without it (made-up scene, no score)              */
+  /* The replies use ordinary fraction arithmetic. Nothing is stored.  */
+  /* ---------------------------------------------------------------- */
+  var HANDOFF = {
+    answer: {
+      request: 'Which is larger, 3/4 or 2/3? Just tell me.',
+      reply: '3/4 is larger than 2/3.',
+      later: 'Not answered in this scene. The reply named a winner and left no method beside it. You do not need to solve the question.',
+      verdict: 'The reply can be right and still leave the method with the tool. The next question is a different check, and this scene does not show how it would go.'
+    },
+    reason: {
+      request: 'I think 3/4 is larger because 3 is more than 2. Is that a good reason?',
+      reply: '3/4 is larger, but not because 3 is greater than 2. The denominators differ, so that reason is not enough. With equal-sized parts, 3/4 = 9/12 and 2/3 = 8/12, and 9 is greater than 8.',
+      later: 'Not answered in this scene. They offered a reason, and the reply replaced it with a method they have not used on a new pair. You do not need to solve the question.',
+      verdict: 'Bringing a reason keeps some of the thinking with the learner, even when the reason is not enough. Watching a correction is not the same as using the method the next day.'
+    },
+    hint: {
+      request: 'Give me one hint for comparing 3/4 and 2/3. I will try a similar question myself tomorrow.',
+      reply: 'Before you compare the top numbers, look at the bottom ones. Try rewriting both fractions so the pieces are the same size, then decide which is larger and say how you know.',
+      later: 'Not answered in this scene. They asked for a hint and named a later try. The blank is that try, and this scene stops before it happens. You do not need to solve the question.',
+      verdict: 'A hint, plus a plan to try the next one alone, sets up that later check. Naming the plan is not evidence that the try went well.'
+    }
+  };
+
+  (function () {
+    var field = byId('handoff-field');
+    if (!field) return;
+    var render = function () {
+      var checked = field.querySelector('input:checked');
+      var item = HANDOFF[checked ? checked.value : 'answer'] || HANDOFF.answer;
+      byId('handoff-request').textContent = '“' + item.request + '”';
+      byId('handoff-reply').textContent = item.reply;
+      byId('handoff-later').textContent = item.later;
+      byId('handoff-verdict').textContent = item.verdict;
+    };
+    field.addEventListener('change', render);
+    field.hidden = false;
+    render();
+  })();
+
+  /* ---------------------------------------------------------------- */
   /* Percent or points? (illustration on visitor-chosen numbers)       */
   /* ---------------------------------------------------------------- */
   (function () {

@@ -92,7 +92,8 @@ for ident in ('controls', 'filter', 'kind', 'topic', 'sort', 'reset', 'result', 
         errors.append(f'catalogue missing #{ident}')
 
 home_scan = pages[(root / 'index.html').resolve()]
-for ident in ('fit-select', 'fit-verdict', 'roles-field', 'roles-body', 'sort-play', 'sort-static', 'percent-base',
+for ident in ('fit-select', 'fit-verdict', 'roles-field', 'roles-body', 'sort-play', 'sort-static', 'handoff-field',
+              'handoff-request', 'handoff-reply', 'handoff-later', 'handoff-verdict', 'percent-base',
               'percent-change', 'percent-sum', 'checkin-form', 'checkin-result', 'findings', 'timeline-list', 'motion'):
     if ident not in home_scan.ids:
         errors.append(f'home missing #{ident}')

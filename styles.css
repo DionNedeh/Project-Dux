@@ -138,6 +138,17 @@ footer .soft{opacity:.6}
 .bar-fill{height:100%;background:var(--leaf);width:0}
 .bar-fill.b-alt{background:var(--accent)}
 .sum-line{font-family:Georgia,serif;font-size:20px;line-height:1.45;max-width:760px}
+.handoff-scene{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:8px 0 18px}
+.handoff-panel{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);padding:18px 18px 6px;min-width:0}
+.handoff-panel h4{margin-bottom:12px}
+.handoff-task{margin:0 0 12px}
+.handoff-quote{font-family:Georgia,serif;font-size:clamp(18px,2vw,24px);line-height:1.35;margin:0 0 14px;color:var(--ink)}
+.handoff-reply{margin:0 0 12px;padding:12px 14px;background:var(--sage);border-left:4px solid var(--leaf)}
+.handoff-reply p{margin:0}
+.handoff-reply .handoff-kicker{margin-bottom:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.handoff-blank{flex:1;margin:0 0 12px;padding:14px;border:1px dashed #9d8a7c;color:var(--muted);line-height:1.6}
+#handoff-field .chip{max-width:100%}
+#handoff-field .chip span{white-space:normal;max-width:100%}
 /* sorting game */
 .sorter{max-width:760px}
 .sort-card{font-family:Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.35;background:#fff;border:1px solid var(--line);padding:24px;margin:10px 0 18px}
@@ -187,7 +198,7 @@ nav::-webkit-scrollbar{display:none}
 .path h3{margin:30px 0 15px}
 .footer-row{flex-direction:column}
 .practice{gap:30px}
-.research-cards,.evidence-grid,.tool-cols{grid-template-columns:1fr}
+.research-cards,.evidence-grid,.tool-cols,.handoff-scene{grid-template-columns:1fr}
 .research-card h3{margin:22px 0 12px}
 .tool-key-list div{grid-template-columns:1fr;gap:4px}
 .role-table th{width:40%}
