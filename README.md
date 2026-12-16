@@ -23,7 +23,7 @@ Each tool opens with a one-line takeaway, works without JavaScript (the page shi
 | Percent or points? | Illustration | Two sliders show why a relative difference is not a difference in points. |
 | After I used it | Qualitative guide | A private six-question check-in with a short reflection. |
 
-The tools draw on the library and add no new claims. The homepage and every library page carry a Content-Security-Policy that allows only the site’s own scripts, stylesheets and images. `origin.html` reproduces the origin post verbatim and links to the original public Facebook post; no page loads third-party content.
+The tools draw on the library and add no new claims. The homepage and every library page carry a Content-Security-Policy that allows only the site’s own scripts, stylesheets and images. `origin.html` reproduces the origin post verbatim and links to the original public Facebook post; no page loads third-party content. Every public page ends with the same footer notice: Project Dux is mainly an educational resource and general information, not a school, a product, a service, or professional advice. The site does not run accounts or analytics, and it does not save or send what a visitor types or chooses.
 
 ## Research library
 

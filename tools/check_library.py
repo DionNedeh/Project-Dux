@@ -122,6 +122,20 @@ elif dates != sorted(dates):
 if 'A visual draft for discussion' in index:
     errors.append('draft label remains')
 
+# The educational-resource notice has to be in the footer of every public page, including
+# ones a reader can open directly. The wording lives in tools/build_library.py (NOTICE).
+notice_marks = (
+    'Project Dux is mainly an educational resource',
+    'not professional educational, legal, medical, or safeguarding advice',
+    'id="site-notice"',
+)
+for p in pages:
+    text = p.read_text(encoding='utf-8-sig')
+    start, end = text.find('<footer'), text.find('</footer>')
+    chunk = text[start:end] if 0 <= start < end else ''
+    if any(mark not in chunk for mark in notice_marks):
+        errors.append(f'{p.relative_to(root.resolve())}: educational-resource notice missing from the footer')
+
 if errors:
     print('\n'.join(errors)); sys.exit(1)
 print(f'PASS: {len(pages)} HTML pages; links, anchors, unique IDs, one h1 each, no inline style or script, '

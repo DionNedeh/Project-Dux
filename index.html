@@ -8,7 +8,7 @@
 <meta name="description" content="Project Dux explores thoughtful approaches to AI and education: learning about AI, learning with it, and keeping room to learn without it.">
 <title>Project Dux — Learning, with intention</title>
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=a0df930e9845">
+<link rel="stylesheet" href="styles.css?v=5f76be55245f">
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -262,7 +262,7 @@
     <div class="eyebrow">A private check-in / 06</div>
     <div>
       <h2 id="checkin-title">How am I <em>using it?</em></h2>
-      <p>Six quick questions for a learner to ask after using AI for schoolwork or study. Answers stay in this browser tab. Nothing is saved or sent, and the reflection is not a grade or a judgment.</p>
+      <p>Six quick questions for a learner to ask after using AI for schoolwork or study. Answers stay in this browser tab. The site does not save or send them, and the reflection is not a grade or a judgment.</p>
     </div>
   </div>
   <div class="tool checkin" aria-labelledby="checkin-tool-title">
@@ -270,7 +270,7 @@
       <h3 id="checkin-tool-title">After I used it</h3>
       <span class="tool-badge" data-kind="guide">Qualitative guide</span>
     </div>
-    <form id="checkin-form" novalidate>
+    <form id="checkin-form" autocomplete="off" novalidate>
       <fieldset><legend>Did I try the task myself before asking?</legend><div class="yn"><label class="chip"><input type="radio" name="q1" value="yes"><span>Yes</span></label><label class="chip"><input type="radio" name="q1" value="no"><span>Not yet</span></label></div></fieldset>
       <fieldset><legend>Could I explain the result to someone without the tool?</legend><div class="yn"><label class="chip"><input type="radio" name="q2" value="yes"><span>Yes</span></label><label class="chip"><input type="radio" name="q2" value="no"><span>Not yet</span></label></div></fieldset>
       <fieldset><legend>Did I check at least one claim somewhere else?</legend><div class="yn"><label class="chip"><input type="radio" name="q3" value="yes"><span>Yes</span></label><label class="chip"><input type="radio" name="q3" value="no"><span>Not yet</span></label></div></fieldset>
@@ -415,8 +415,10 @@
 </section>
 </main>
 
-<footer><div>Project Dux <span class="soft"> / A project by Voelori</span></div><div>Learning is a human journey.</div></footer>
-<p class="footer-note">Project Dux is general information for learners, families, and educators. It is not legal, medical, or safeguarding advice, and it does not replace the judgment of a learner’s teachers, caregivers, or school. If a child is in immediate danger, contact local emergency services.</p>
+<footer>
+  <div class="footer-row"><div>Project Dux <span class="soft"> / A project by Voelori</span></div><div>Learning is a human journey.</div></div>
+  <p class="footer-note" id="site-notice">Project Dux is mainly an educational resource about learning with and without AI. It is general information for learners, families, and educators. It is not a school, a product, or a service, and it is not professional educational, legal, medical, or safeguarding advice. It does not replace the judgment of a learner’s teachers, caregivers, or school. This site does not run accounts or analytics, and nothing you type or choose here is saved by the site or sent to it. Names of organizations, studies, and products are used to identify sources. Project Dux is not affiliated with them and does not endorse them. Third-party texts are linked, not republished, apart from the August 2023 origin post, which is reproduced with its author’s permission. If a child is in immediate danger, contact local emergency services.</p>
+</footer>
 <script src="site.js?v=4c2d8d1fd87f" defer></script>
 </body>
 </html>
