@@ -4,7 +4,7 @@ Project Dux is Voelori’s exploration of AI in education: learning about AI, us
 
 ## What is on the site
 
-The homepage keeps its original introduction, paths, thoughtful-pause questions, origin reflection, leaf illustration and motion control. It adds six small explanatory tools, dated research findings, a panel on what the research cannot say yet, further reading and a project timeline, and links to companion projects with distinct subjects.
+The homepage keeps its original introduction, paths, thoughtful-pause questions, origin reflection, leaf illustration and motion control. It adds seven small explanatory tools, dated research findings, a panel on what the research cannot say yet, further reading and a project timeline, and links to companion projects with distinct subjects.
 
 ### The explanatory tools
 
@@ -20,6 +20,7 @@ Each tool opens with a one-line takeaway, works without JavaScript (the page shi
 | Keep it, or hand it over? | Qualitative guide | A sorting game: eight requests a learner might type. No score; each card shows one way to see it, and one honestly depends on the purpose. |
 | Who does what in a learning moment | Qualitative guide | The parts played by a learner, an educator, a family and an AI tool across five tasks. |
 | Before taking on a new AI tool: step by step | Qualitative guide | Seven native disclosures, from naming the learning goal to planning how to stop and report a problem. |
+| With help, then without it | Qualitative guide | A made-up scene: one fraction comparison with a tool, then a similar question the next day with the tool closed. Three requests, no score, and no claim that any of them worked. |
 | Percent or points? | Illustration | Two sliders show why a relative difference is not a difference in points. |
 | After I used it | Qualitative guide | A private six-question check-in with a short reflection. |
 
