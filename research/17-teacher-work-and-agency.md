@@ -18,4 +18,4 @@ Consider practical evaluation, privacy, bias, human accountability and pedagogic
 
 ## Further in the library
 
-For survey figures on teachers’ AI use, guidance and self-estimated time savings, and why they differ from measured results, see [How AI is being used: what surveys show](28-what-surveys-show.md).
+For survey figures on teachers’ AI use, guidance and self-estimated time savings, and why they differ from measured results, see [How AI is being used: what surveys show](28-what-surveys-show.md). For a randomized trial that measured lesson-preparation time, see [Does AI save teachers time?](38-teacher-time-and-ai.md)

@@ -26,6 +26,14 @@ In May 2026, 72% of US parents said they used AI, up from 54% fifteen months ear
 
 In early 2026, 80.6% of UK teachers answering the National Literacy Trust’s annual survey who had heard of generative AI said they had used it, up from 58.0% a year earlier, and 60.1% said they were worried about pupils using it. [S47](07-source-records.md#s47) The survey does not describe how teachers were recruited, so it shows the views of those who answered rather than of all UK teachers.
 
+## Schools in England
+
+England’s Department for Education commissions a weighted survey of state schools. In early 2025, 44% of teachers said they used generative AI for school activities, most often for lesson planning (35%) and rarely for marking (5%). 73% of secondary teachers thought pupils had used it for homework, against 12% of primary teachers, and about a fifth of schools had a policy on the safe and appropriate use of AI. [S52](07-source-records.md#s52) This 44% and the 80.6% above come from different samples, questions and years; they are not a trend. See [does AI save teachers time?](38-teacher-time-and-ai.md)
+
+## University students in the United Kingdom
+
+In December 2025, 95% of full-time UK undergraduates in a think tank’s yearly survey said they used AI in at least one way, 94% used generative AI to help with assessed work, and 12% said they had included AI-generated text directly in assessed work. [S54](07-source-records.md#s54) See [AI in UK universities](39-uk-university-students.md).
+
 ## Reading survey figures
 
 - Check who was asked, when, and exactly what the question said.
@@ -33,4 +41,4 @@ In early 2026, 80.6% of UK teachers answering the National Literacy Trust’s an
 - Surveys that share a panel are not independent confirmation of each other. A 2026 Walton–Gallup teacher survey, for example, drew on RAND’s American Teacher Panel. [S33](07-source-records.md#s33)
 - Self-reports of time saved, cheating by others or difficulty without AI are perceptions, not measurements.
 
-Apart from the UK teacher survey, these surveys are all from the United States. Use elsewhere, and effects on learning anywhere, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).
+Apart from the three UK surveys, these are all from the United States. A secondary analysis of the OECD’s TALIS 2024 survey covers teachers in 31 European systems, but describes only the teachers it analysed. [S53](07-source-records.md#s53) Use elsewhere, and effects on learning anywhere, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).

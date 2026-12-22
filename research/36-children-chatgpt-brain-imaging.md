@@ -23,4 +23,4 @@ Other limits stack up: very small groups, children and adults told different thi
 - Check whether the measure is learning, behaviour, or brain activity, and over what time.
 - Treat a single small imaging study as a reason for better studies, not as a finding about children’s development.
 
-The question of what generative chatbots do for or to young children, in ordinary use and over time, remains open. See [young children and talking machines](32-young-children-and-voice-assistants.md) and [reading studies](22-reading-studies.md).
+The question of what generative chatbots do for or to young children, in ordinary use and over time, remains open. A later study compared a chatbot with a parent in the same children: see [a chatbot, a parent, or both](37-young-children-chatbot-and-parent.md). See also [young children and talking machines](32-young-children-and-voice-assistants.md) and [reading studies](22-reading-studies.md).
