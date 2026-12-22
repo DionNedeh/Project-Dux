@@ -16,6 +16,7 @@ SNAPSHOT = '12 November 2026'
 ROUNDS = [
     ('13 December 2026', {'29', '30', '31', '32'} | {f's{n}' for n in range(35, 44)}, {'06', '07', '28'}),
     ('14 December 2026', {'33', '34', '35', '36'} | {f's{n}' for n in range(44, 50)}, {'06', '07', '28'}),
+    ('22 December 2026', {'37', '38', '39', '40'} | {f's{n}' for n in range(50, 56)}, {'06', '07', '17', '28', '36'}),
 ]
 UPDATED = ROUNDS[-1][0]
 
@@ -33,7 +34,7 @@ TOPICS = {
     '18': 'children', '19': 'teaching', '20': 'literacy', '21': 'adult', '22': 'evidence', '23': 'children',
     '24': 'independence', '25': 'independence', '26': 'access', '27': 'assessment', '28': 'evidence',
     '29': 'safety', '30': 'evidence', '31': 'teaching', '32': 'children', '33': 'teaching', '34': 'access',
-    '35': 'assessment', '36': 'children',
+    '35': 'assessment', '36': 'children', '37': 'children', '38': 'teaching', '39': 'adult', '40': 'assessment',
 }
 SOURCE_TOPICS = {
     '01': 'independence', '02': 'literacy', '03': 'teaching', '04': 'children', '05': 'children', '06': 'children',
@@ -44,6 +45,7 @@ SOURCE_TOPICS = {
     '32': 'children', '33': 'teaching', '34': 'children', '35': 'safety', '36': 'teaching', '37': 'children',
     '38': 'children', '39': 'evidence', '40': 'evidence', '41': 'children', '42': 'teaching', '43': 'teaching',
     '44': 'teaching', '45': 'independence', '46': 'access', '47': 'teaching', '48': 'assessment', '49': 'children',
+    '50': 'children', '51': 'teaching', '52': 'teaching', '53': 'teaching', '54': 'adult', '55': 'assessment',
 }
 LABELS = {
     'evidence': 'Reading evidence', 'literacy': 'AI literacy', 'teaching': 'Teaching',
