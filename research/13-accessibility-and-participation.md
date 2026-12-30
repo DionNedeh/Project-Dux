@@ -13,3 +13,5 @@ W3C’s WCAG 2.2 provides recommendations for accessible web content and notes t
 ## Equity beyond access
 
 Ask who can afford the tool, whether connectivity is reliable, whether language and examples fit the learner, and whether participation exposes personal data. UNESCO’s broader education-technology report asks whether a technology is relevant, equitable, scalable and sustainable. Its assessment is not a test of a particular generative AI system. [S15](07-source-records.md#s15)
+
+A 2026 case study of three students with disability in one science class found that the students chose to use ChatGPT, and that its long replies and their shifts off the lesson topic made the tool hard to use without a teacher or assistant nearby. Three students are not a result for disabled learners in general. [S59](07-source-records.md#s59) See [choosing ChatGPT is not the same as being able to use it](44-disability-and-chatgpt-in-one-class.md).

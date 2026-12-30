@@ -34,6 +34,14 @@ England’s Department for Education commissions a weighted survey of state scho
 
 In December 2025, 95% of full-time UK undergraduates in a think tank’s yearly survey said they used AI in at least one way, 94% used generative AI to help with assessed work, and 12% said they had included AI-generated text directly in assessed work. [S54](07-source-records.md#s54) See [AI in UK universities](39-uk-university-students.md).
 
+## Fifteen-year-olds in PISA 2025
+
+PISA 2025 asked students in 91 countries and economies how often they used AI chatbots for schoolwork. On average across OECD countries, the report’s table shows 19% using a chatbot every day or almost every day “to help me learn”, and 26% about once or twice a week. Students who said they did not use chatbots for schoolwork generally scored higher in science. The OECD says that pattern is not proof that AI use lowered the scores. [S56](07-source-records.md#s56) More than 40% of responding students in the United States were not given the student questionnaire, so no US figure from PISA is used here. See [what 15-year-olds told PISA](41-pisa-2025-ai-use.md).
+
+## Teachers in TALIS 2024
+
+The OECD’s TALIS 2024 report says around one in three lower-secondary teachers had used AI in their work, on average, with much higher shares in Singapore and the United Arab Emirates and much lower shares in France and Japan. Three in four said they lacked the knowledge or skills to teach using AI. [S57](07-source-records.md#s57) TALIS defines AI more widely than a chatbot. See [teachers and AI in TALIS 2024](42-talis-2024-teachers-and-ai.md).
+
 ## Reading survey figures
 
 - Check who was asked, when, and exactly what the question said.
@@ -41,4 +49,4 @@ In December 2025, 95% of full-time UK undergraduates in a think tank’s yearly 
 - Surveys that share a panel are not independent confirmation of each other. A 2026 Walton–Gallup teacher survey, for example, drew on RAND’s American Teacher Panel. [S33](07-source-records.md#s33)
 - Self-reports of time saved, cheating by others or difficulty without AI are perceptions, not measurements.
 
-Apart from the three UK surveys, these are all from the United States. A secondary analysis of the OECD’s TALIS 2024 survey covers teachers in 31 European systems, but describes only the teachers it analysed. [S53](07-source-records.md#s53) Use elsewhere, and effects on learning anywhere, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).
+The surveys above come from the United States, the United Kingdom, and, for PISA and TALIS, a wider set of education systems. A secondary analysis of TALIS 2024 covers teachers in 31 European systems, but describes only the teachers it analysed. [S53](07-source-records.md#s53) Use elsewhere, and effects on learning anywhere, are not established by them. See [reading claims carefully](22-reading-studies.md) and [access and actual use](23-access-and-use.md).

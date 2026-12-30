@@ -28,7 +28,7 @@ The tools draw on the library and add no new claims. The homepage and every libr
 
 ## Research library
 
-The library contains forty topical chapters, one annotated source catalogue with fifty-five individual source notes, a method and explicit gaps. Source notes distinguish experiments from surveys and institutional guidance, report access limitations, and keep paper versions apart. Original third-party publications are linked, not redistributed. Each page has an “On this page” list where useful, section links, reading time, previous and next links, and links between chapters and the sources they cite. The catalogue has full-text search, type and topic filters, and sorting.
+The library contains forty-five topical chapters, one annotated source catalogue with sixty-one individual source notes, a method and explicit gaps. Source notes distinguish experiments from surveys and institutional guidance, report access limitations, and keep paper versions apart. Original third-party publications are linked, not redistributed. Each page has an “On this page” list where useful, section links, reading time, previous and next links, and links between chapters and the sources they cite. The catalogue has full-text search, type and topic filters, and sorting.
 
 - `index.html`, `styles.css`, `site.js`: the hand-written homepage, its stylesheet and its tools.
 - `origin.html`: the August 13, 2023 origin post, copied verbatim, with a link to the original on Facebook.
