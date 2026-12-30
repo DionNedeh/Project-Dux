@@ -1,6 +1,6 @@
 # Project Dux research library
 
-Research snapshot: 12 November 2026, with a third review round on 13 December 2026, a fourth on 14 December 2026 and a fifth on 22 December 2026. This library examines learning about AI, learning with AI, learning without it, and conditions for safe and equitable education. The corpus is a starting foundation, not an exhaustive or systematic review. Read source notes for design, access and limits; policy guidance is not trial evidence. Findings from particular populations, models and tasks should not be generalized to every learner.
+Research snapshot: 12 November 2026, with a third review round on 13 December 2026, a fourth on 14 December 2026, a fifth on 22 December 2026 and a sixth on 30 December 2026. This library examines learning about AI, learning with AI, learning without it, and conditions for safe and equitable education. The corpus is a starting foundation, not an exhaustive or systematic review. Read source notes for design, access and limits; policy guidance is not trial evidence. Findings from particular populations, models and tasks should not be generalized to every learner.
 
 ## Research chapters
 
@@ -45,5 +45,10 @@ Research snapshot: 12 November 2026, with a third review round on 13 December 20
 - [38 — Does AI save teachers time? A trial, a survey and the teachers who do not use it](38-teacher-time-and-ai.md)
 - [39 — Almost every student: AI in UK universities](39-uk-university-students.md)
 - [40 — Feedback on writing, with a person in the loop](40-feedback-on-writing.md)
+- [41 — What 15-year-olds told PISA about AI chatbots](41-pisa-2025-ai-use.md)
+- [42 — Teachers and AI in TALIS 2024](42-talis-2024-teachers-and-ai.md)
+- [43 — Higher-rated comments, similar revisions](43-better-comments-similar-revisions.md)
+- [44 — Choosing ChatGPT is not the same as being able to use it](44-disability-and-chatgpt-in-one-class.md)
+- [45 — A year-end note on the 2026 research](45-year-end-2026-research-recap.md)
 
 The Markdown chapters are the source of the public HTML pages. `python tools/build_library.py` regenerates them; `python tools/check_library.py` verifies local links and anchors, IDs, one h1 per page, versioned assets, sequential source records, the catalogue controls, the homepage tools and key original page content. There is no collection of user inputs or third-party runtime script. Public pages carry an educational-resource notice in the footer.

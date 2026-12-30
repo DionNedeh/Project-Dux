@@ -17,3 +17,5 @@ A widely shared MIT Media Lab preprint recorded EEG while 54 adults wrote short 
 ## Reading these claims
 
 Headlines about AI “rotting” or “boosting” the brain usually go further than the studies. Ask: Who took part? Was anyone randomized? Was learning measured, or a proxy such as effort, confidence or brain activity? Was it measured later, without the tool? See [reading claims carefully](22-reading-studies.md). None of the studies here involves children, and none follows learners for more than a few months.
+
+A 2026 writing study distinguished handing surface wording to a tool from handing over ideas and reasoning. Open AI use went with stronger essays while the tool was available, and with weaker results on a task a week later without it, compared with a more bounded use. The classes were not randomized student by student, and the authors do not treat the result as a settled cause. [S60](07-source-records.md#s60)

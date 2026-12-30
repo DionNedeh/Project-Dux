@@ -17,3 +17,5 @@ The Turkish researchers observed a mismatch between students’ perceptions and 
 ## Further in the library
 
 For how different kinds of help compare, see [Solutions, explanations and hints](24-solutions-and-explanations.md). For what studies say about effort, confidence and over-reliance, see [Effort, confidence and reliance](25-effort-confidence-reliance.md).
+
+PISA 2025 adds a cross-section, not a trial: 15-year-olds who said they did not use AI chatbots for schoolwork generally scored higher in science than those who did, and the OECD says that pattern is not proof that AI use lowered the scores. [S56](07-source-records.md#s56) One writing study scored essays made with AI and a later task done without it; its authors treat the result as an association across six classes. [S60](07-source-records.md#s60)

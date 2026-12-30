@@ -26,6 +26,8 @@ In England’s official Technology in Schools Survey, fielded in early 2025, 44%
 
 A secondary analysis of the OECD’s TALIS 2024 survey looked at 13,440 lower-secondary teachers in 31 European systems who had given a view on every AI statement they were asked about. It sorted them by attitude and use. Just over half were not using AI, and they fell into two groups with different reasons: one mostly said they lacked the knowledge and skills, the other mostly said they did not believe AI should be used in teaching. [S53](07-source-records.md#s53) The analysis left out almost nine in ten teachers in the files and did not use the survey’s sampling design, so these are patterns among the teachers analysed, not percentages of Europe’s teachers.
 
+The OECD’s own TALIS 2024 report, now read, says around one in three lower-secondary teachers had used AI in their work, on average, and three in four said they lacked the knowledge or skills to teach using AI. [S57](07-source-records.md#s57) That report and the secondary analysis answer different questions and should not be averaged. See [teachers and AI in TALIS 2024](42-talis-2024-teachers-and-ai.md).
+
 ## What to take from it
 
 - **Ask how time was measured:** an estimate, a diary and a log are not the same thing.
